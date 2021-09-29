@@ -1,1 +1,30 @@
-Welcome to the censo-querido-diario wiki!
+# Repositório de atas das reuniões do Censo do projeto [Querido Diário](https://github.com/okfn-brasil/querido-diario)
+
+## 2020
+* [08 setembro](https://github.com/okfn-brasil/censo-querido-diario/wiki/Reuni%C3%A3o-Censo-Querido-Di%C3%A1rio-(08-set.-2020))
+* [17 setembro](https://github.com/okfn-brasil/censo-querido-diario/wiki/Reuni%C3%A3o-Censo-Querido-Di%C3%A1rio-(17-set.-2020))
+* [24 setembro](https://github.com/okfn-brasil/censo-querido-diario/wiki/Reuni%C3%A3o-Censo-Querido-Di%C3%A1rio-(24-set.-2020))
+* [08 outubro](https://github.com/okfn-brasil/censo-querido-diario/wiki/Reuni%C3%A3o-Censo-Querido-Di%C3%A1rio-(08-out.-2020))
+* [15 outubro](https://github.com/okfn-brasil/censo-querido-diario/wiki/Reuni%C3%A3o-Censo-Querido-Di%C3%A1rio-(15-out.-2020))
+* [29 outubro](https://github.com/okfn-brasil/censo-querido-diario/wiki/Reuni%C3%A3o-Censo-Querido-Di%C3%A1rio-(29-out.-2020))
+* [17 dezembro](https://github.com/okfn-brasil/censo-querido-diario/wiki/Reuni%C3%A3o-Censo-Querido-Di%C3%A1rio-(17-dez.-2020))
+* [23 dezembro](https://github.com/okfn-brasil/censo-querido-diario/wiki/Reuni%C3%A3o-Censo-Querido-Di%C3%A1rio-(21-dez.-2020))
+
+## 2021
+* [14 janeiro](https://github.com/okfn-brasil/censo-querido-diario/wiki/Reuni%C3%A3o-Censo-Querido-Di%C3%A1rio-(14-jan.-2021))
+* [21 janeiro](https://github.com/okfn-brasil/censo-querido-diario/wiki/Reuni%C3%A3o-Censo-Querido-Di%C3%A1rio-(21-jan.-2021))
+* [04 fevereiro](https://github.com/okfn-brasil/censo-querido-diario/wiki/Reuni%C3%A3o-Censo-Querido-Di%C3%A1rio-(04-fev.-2021))
+* [11 fevereiro](https://github.com/okfn-brasil/censo-querido-diario/wiki/Reuni%C3%A3o-Censo-Querido-Di%C3%A1rio-(11-fev.-2021))
+* [18 fevereiro](https://github.com/okfn-brasil/censo-querido-diario/wiki/Reuni%C3%A3o-Censo-Querido-Di%C3%A1rio-(18-fev.-2021))
+* [04 março](https://github.com/okfn-brasil/censo-querido-diario/wiki/Reuni%C3%A3o-Censo-Querido-Di%C3%A1rio-(04-mar.-2021))
+* [11 março](https://github.com/okfn-brasil/censo-querido-diario/wiki/Reuni%C3%A3o-Censo-Querido-Di%C3%A1rio-(11-mar.-2021))
+* [18 março](https://github.com/okfn-brasil/censo-querido-diario/wiki/Reuni%C3%A3o-Censo-Querido-Di%C3%A1rio-(18-mar.-2021))
+* [01 abril](https://github.com/okfn-brasil/censo-querido-diario/wiki/Reuni%C3%A3o-Censo-Querido-Di%C3%A1rio-(01-abr.-2021))
+* [08 abril](https://github.com/okfn-brasil/censo-querido-diario/wiki/Reuni%C3%A3o-Censo-Querido-Di%C3%A1rio-(08-abr.-2021))
+* [15 abril](https://github.com/okfn-brasil/censo-querido-diario/wiki/Reuni%C3%A3o-Censo-Querido-Di%C3%A1rio-(15-abr.-2021))
+* [22 abril](https://github.com/okfn-brasil/censo-querido-diario/wiki/Reuni%C3%A3o-Censo-Querido-Di%C3%A1rio-(22-abr.-2021))
+* [29 abril](https://github.com/okfn-brasil/censo-querido-diario/wiki/Reuni%C3%A3o-Censo-Querido-Di%C3%A1rio-(29-abr.-2021))
+* [20 maio](https://github.com/okfn-brasil/censo-querido-diario/wiki/Reuni%C3%A3o-Censo-Querido-Di%C3%A1rio-(20-maio-2021))
+* [17 junho](https://github.com/okfn-brasil/censo-querido-diario/wiki/Reuni%C3%A3o-Censo-Querido-Di%C3%A1rio-(17-jun.-2021))
+* [01 julho](https://github.com/okfn-brasil/censo-querido-diario/wiki/Reuni%C3%A3o-Censo-Querido-Di%C3%A1rio-(01-jul.-2021))
+* [08 julho](https://github.com/okfn-brasil/censo-querido-diario/wiki/Reuni%C3%A3o-Censo-Querido-Di%C3%A1rio-(08-jul.-2021))
